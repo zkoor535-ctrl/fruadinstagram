@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 350px;
+            width: 100%;
+        }
+
+        .phone-mockup {
+            background: white;
+            border: 1px solid #dbdbdb;
+            border-radius: 1px;
+            padding: 40px;
+            margin-bottom: 10px;
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .logo h1 {
+            font-family: 'Brush Script MT', cursive;
+            font-size: 50px;
+            font-weight: 400;
+        }
+
+        .form-group {
+            margin-bottom: 6px;
+        }
+
+        input {
+            width: 100%;
+            padding: 9px 8px;
+            background-color: #fafafa;
+            border: 1px solid #dbdbdb;
+            border-radius: 3px;
+            font-size: 12px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #a8a8a8;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 8px;
+            background-color: #4cb5f9;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            margin-top: 14px;
+            margin-bottom: 20px;
+        }
+
+        .login-btn:hover {
+            background-color: #1da1f2;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            margin: 20px 0;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px solid #dbdbdb;
+        }
+
+        .divider span {
+            padding: 0 18px;
+            color: #8e8e8e;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .fb-login {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .fb-login a {
+            color: #385185;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .forgot {
+            text-align: center;
+            font-size: 12px;
+        }
+
+        .forgot a {
+            color: #00376b;
+            text-decoration: none;
+        }
+
+        .signup-box {
+            background: white;
+            border: 1px solid #dbdbdb;
+            border-radius: 1px;
+            padding: 25px 40px;
+            text-align: center;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .signup-box a {
+            color: #0095f6;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .warning-box {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        .warning-box h3 {
+            color: #856404;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .warning-box p {
+            color: #856404;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .warning-box ul {
+            color: #856404;
+            font-size: 14px;
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .warning-box li {
+            margin-bottom: 8px;
+        }
+
+        .close-btn {
+            background: #856404;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+            font-weight: 600;
+        }
+
+        .close-btn:hover {
+            background: #664d03;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="phone-mockup">
+            <div class="logo">
+                <h1>Instagram</h1>
+            </div>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <input type="text" id="username" placeholder="Phone number, username, or email" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="login-btn">Log In</button>
+            </form>
+
+            <div class="divider">
+                <span>OR</span>
+            </div>
+
+            <div class="fb-login">
+                <a href="#" id="fbLogin">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#385185" style="vertical-align: middle; margin-right: 8px;">
+                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                    </svg>
+                    Log in with Facebook
+                </a>
+            </div>
+
+            <div class="forgot">
+                <a href="#">Forgot password?</a>
+            </div>
+        </div>
+
+        <div class="signup-box">
+            Don't have an account? <a href="#">Sign up</a>
+        </div>
+
+        <div class="warning-box" id="warningBox">
+            <h3>⚠️ PHISHING ALERT - Educational Demonstration</h3>
+            <p><strong>You just entered your credentials on a fake login page!</strong></p>
+            <p>This is a demonstration to teach you about phishing attacks. In a real phishing scenario, criminals would now have:</p>
+            <ul>
+                <li>Your username: <strong id="capturedUser"></strong></li>
+                <li>Your password: <strong id="capturedPass"></strong></li>
+            </ul>
+            <p><strong>How to protect yourself:</strong></p>
+            <ul>
+                <li>Always check the URL in the address bar</li>
+                <li>Look for HTTPS and the padlock icon</li>
+                <li>Be suspicious of links in emails or messages</li>
+                <li>Enable two-factor authentication</li>
+                <li>Never enter credentials on suspicious websites</li>
+            </ul>
+            <button class="close-btn" onclick="resetForm()">Understood - Try Again</button>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('loginForm');
+        const warningBox = document.getElementById('warningBox');
+        const phoneBox = document.querySelector('.phone-mockup');
+        const signupBox = document.querySelector('.signup-box');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            
+            // Mask password for display
+            const maskedPassword = '*'.repeat(password.length);
+            
+            document.getElementById('capturedUser').textContent = username;
+            document.getElementById('capturedPass').textContent = maskedPassword;
+            
+            // Show warning and hide login form
+            phoneBox.style.display = 'none';
+            signupBox.style.display = 'none';
+            warningBox.style.display = 'block';
+        });
+
+        document.getElementById('fbLogin').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('This Facebook login button is also fake! Always verify you\'re on the real website.');
+        });
+
+        function resetForm() {
+            document.getElementById('username').value = '';
+            document.getElementById('password').value = '';
+            phoneBox.style.display = 'block';
+            signupBox.style.display = 'block';
+            warningBox.style.display = 'none';
+        }
+    </script>
+</body>
+</html>
